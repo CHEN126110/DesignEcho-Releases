@@ -9,7 +9,7 @@
 [![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0078D6?logo=windows&logoColor=white)](#平台支持)
 [![macOS](https://img.shields.io/badge/macOS-Apple%20Silicon%20%2F%20Intel%20(Planned)-555555?logo=apple&logoColor=white)](#平台支持)
 [![Photoshop](https://img.shields.io/badge/Photoshop-2024%20(25.0%2B)-31A8FF?logo=adobephotoshop&logoColor=white)](#系统要求)
-[![Latest Release](https://img.shields.io/badge/Download-v1.0.0-2ea44f)](https://github.com/CHEN126110/DesignEcho-Releases/releases/latest)
+[![Latest Release](https://img.shields.io/badge/Download-v1.0.1-2ea44f)](https://github.com/CHEN126110/DesignEcho-Releases/releases/latest)
 [![Privacy](https://img.shields.io/badge/Privacy-Local%20First-6e5494)](#隐私与安全)
 
 [产品简介](#产品简介) · [平台支持](#平台支持) · [核心能力](#核心能力) · [下载与安装](#下载与安装) · [快速上手](#快速上手) · [版本历史](#版本历史) · [隐私与安全](#隐私与安全) · [常见问题](#常见问题) · [反馈与声明](#反馈与声明)
@@ -32,7 +32,7 @@
 
 | 平台 | 架构 | 当前状态 | 说明 |
 | --- | --- | --- | --- |
-| **Windows 10 / 11** | 64 位（`x64`） | **已支持（[`v1.0.0`](https://github.com/CHEN126110/DesignEcho-Releases/releases/tag/v1.0.0)）** | 安装向导自动部署 Photoshop 插件，支持应用内自动更新 |
+| **Windows 10 / 11** | 64 位（`x64`） | **已支持（[`v1.0.1`](https://github.com/CHEN126110/DesignEcho-Releases/releases/tag/v1.0.1)）** | 支持标准版、独立版与绿色便携版 Photoshop 插件部署及应用内自动更新 |
 | **macOS 13+** | Apple Silicon（`arm64`，M1–M4） | **适配规划中** | 计划提供独立 `.dmg` 安装包、Apple 公证与应用内自动更新 |
 | **macOS 13+** | Intel（`x64`） | **适配规划中** | 计划提供独立 `.dmg` 安装包与应用内自动更新 |
 
@@ -60,8 +60,8 @@
 | 项目 | 最低要求 |
 | --- | --- |
 | **操作系统** | Windows 10 / 11（64 位） · macOS 13+（适配规划中） |
-| **Adobe Photoshop** | Adobe Photoshop 2024（`25.0`）或更新版本（兼容 2024 / 2025 / 2026） |
-| **Adobe Creative Cloud** | 需保留 Creative Cloud 桌面组件，用于自动安装与升级 Photoshop 插件 |
+| **Adobe Photoshop** | Adobe Photoshop 2024（`25.0`）或更新版本（兼容 2024 / 2025 / 2026，支持 Creative Cloud 标准版、独立安装版与绿色/便携版） |
+| **Adobe Creative Cloud** | 可选；若使用独立版或绿色/便携版 Photoshop，可由安装向导自动检测或在应用「设置 → 常规 → Photoshop 插件」中手动一键部署 |
 | **模型访问** | 自行准备任一受支持的云端视觉模型 API 密钥，或配置本地 Ollama |
 | **可选配套** | Eagle（本地素材库） |
 
@@ -80,7 +80,7 @@
 每个版本页面均提供官方 **SHA-256** 校验码。运行安装包前可在 PowerShell 中核对：
 
 ```powershell
-Get-FileHash .\DesignEcho-Setup-1.0.0-Windows-x64.exe -Algorithm SHA256
+Get-FileHash .\DesignEcho-Setup-1.0.1-Windows-x64.exe -Algorithm SHA256
 ```
 
 ### 3. 安装步骤（Windows）
@@ -88,7 +88,7 @@ Get-FileHash .\DesignEcho-Setup-1.0.0-Windows-x64.exe -Algorithm SHA256
 1. **安装前建议先关闭正在运行的 Adobe Photoshop**；
 2. 双击运行安装程序，按向导选择安装目录完成安装：
    - 早期版本暂未配置商业代码签名证书，首次运行可能出现 Windows SmartScreen 提示；核对 SHA-256 一致后，点击 **「更多信息」→「仍要运行」** 即可继续；
-   - 安装向导会自动检测本机 Photoshop 2024+ 并部署 DesignEcho 插件；
+   - 安装向导会自动检测本机 Photoshop 2024+（含独立版与绿色便携版）并部署 DesignEcho 插件；若暂未检测到，也可先完成主程序安装，后续在应用「设置 → 常规 → Photoshop 插件」中一键部署；
 3. 启动 Photoshop，在顶部菜单 **「增效工具 / 插件 → DesignEcho」** 打开面板，即可与桌面端自动连接。
 
 ---
@@ -108,6 +108,7 @@ Get-FileHash .\DesignEcho-Setup-1.0.0-Windows-x64.exe -Algorithm SHA256
 
 | 版本 | 发布日期 | 支持平台 | 版本摘要 |
 | --- | --- | --- | --- |
+| [`v1.0.1`](https://github.com/CHEN126110/DesignEcho-Releases/releases/tag/v1.0.1) | `2026-12-08` | Windows 64 位 | 修复部分环境误报未找到 Photoshop 与首次配 Key 默认模型不匹配问题；新增独立/绿色便携版 Photoshop 插件多源检测与应用内自助部署；优化首页即刻创作、设置页层级与 Smile AI Studio 顶层配置 |
 | [`v1.0.0`](https://github.com/CHEN126110/DesignEcho-Releases/releases/tag/v1.0.0) | `2026-12-08` | Windows 64 位 | 首个正式版：Photoshop 原生分层协作、视觉自检、参考画布与网页拆解、多模型密钥自由接入与本地离线抠图 |
 
 ---
@@ -123,8 +124,9 @@ Get-FileHash .\DesignEcho-Setup-1.0.0-Windows-x64.exe -Algorithm SHA256
 
 ## 常见问题
 
-**Q：安装后在 Photoshop 菜单中找不到 DesignEcho 面板？**
-- 请确认安装前已退出 Photoshop，安装完成后**完全重启一次 Photoshop**，再打开顶部菜单「增效工具 / 插件 → DesignEcho」，并确认 Photoshop 版本为 2024（`25.0`）或更高。
+**Q：安装后在 Photoshop 菜单中找不到 DesignEcho 面板，或使用绿色/便携版 Photoshop？**
+- 请先确认安装完成后**完全重启一次 Photoshop**，再打开顶部菜单「增效工具 / 插件 → DesignEcho」，并确认 Photoshop 版本为 2024（`25.0`）或更高；
+- 若使用独立版或绿色/便携版 Photoshop，可打开 DesignEcho 前往 **「设置 → 常规 → Photoshop 插件」** 一键重新检测，或直接选择你的 `Photoshop.exe` / 绿色版目录完成部署。
 
 **Q：安装时提示需要 Adobe 系统权限（如错误码 `-175`）怎么办？**
 - 这是 Adobe Creative Cloud 插件安装组件请求系统授权；请在弹窗中允许授权，或待权限就绪后重新运行同一安装程序。
