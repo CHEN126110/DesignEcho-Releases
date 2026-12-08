@@ -157,7 +157,7 @@ certutil -hashfile DesignEcho-Setup-1.0.0-Windows-x64.exe SHA256
 
 | 版本 | 发布日期 | 适用平台 | 内置 PS 插件 | 状态 | 版本摘要 |
 | --- | --- | --- | --- | --- | --- |
-| `v1.0.0` | `2026-12-08` | Windows 64 位 | `v2.0.0` | 即将上架（首发正式版） | DesignEcho Windows 首个纯净初始化正式版：支持原生 Photoshop 分层交付、视觉自检闭环、参考画布与网页拆解、自有模型密钥安全托管、本地离线抠图与无损卸载 |
+| [`v1.0.0`](https://github.com/CHEN126110/DesignEcho-Releases/releases/tag/v1.0.0) | `2026-12-08` | Windows 64 位 | `v2.0.0` | **已发布（Latest）** | DesignEcho Windows 首个纯净初始化正式版：支持原生 Photoshop 分层交付、视觉自检闭环、参考画布与网页拆解、自有模型密钥安全托管、本地离线抠图与无损卸载 |
 
 > 后续每当发布 `v1.0.1`、`v1.1.0` 或 macOS 首个正式版本时，本表将按时间倒序追加并直接链接至对应的 GitHub Release 页面。
 
