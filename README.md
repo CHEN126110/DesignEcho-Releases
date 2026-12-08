@@ -9,7 +9,7 @@
 [![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0078D6?logo=windows&logoColor=white)](#平台支持)
 [![macOS](https://img.shields.io/badge/macOS-Apple%20Silicon%20%2F%20Intel%20(Planned)-555555?logo=apple&logoColor=white)](#平台支持)
 [![Photoshop](https://img.shields.io/badge/Photoshop-2024%20(25.0%2B)-31A8FF?logo=adobephotoshop&logoColor=white)](#系统要求)
-[![Latest Release](https://img.shields.io/badge/Download-v1.0.3-2ea44f)](https://github.com/CHEN126110/DesignEcho-Releases/releases/latest)
+[![Latest Release](https://img.shields.io/badge/Download-v1.0.4-2ea44f)](https://github.com/CHEN126110/DesignEcho-Releases/releases/latest)
 [![Privacy](https://img.shields.io/badge/Privacy-Local%20First-6e5494)](#隐私与安全)
 
 [产品简介](#产品简介) · [平台支持](#平台支持) · [核心能力](#核心能力) · [下载与安装](#下载与安装) · [快速上手](#快速上手) · [版本历史](#版本历史) · [隐私与安全](#隐私与安全) · [常见问题](#常见问题) · [反馈与声明](#反馈与声明)
@@ -32,7 +32,7 @@
 
 | 平台 | 架构 | 当前状态 | 说明 |
 | --- | --- | --- | --- |
-| **Windows 10 / 11** | 64 位（`x64`） | **已支持（[`v1.0.3`](https://github.com/CHEN126110/DesignEcho-Releases/releases/tag/v1.0.3)）** | 支持标准版、独立版与绿色便携版 Photoshop 插件部署及应用内自动更新 |
+| **Windows 10 / 11** | 64 位（`x64`） | **已支持（[`v1.0.4`](https://github.com/CHEN126110/DesignEcho-Releases/releases/tag/v1.0.4)）** | 支持标准版、独立版与绿色便携版 Photoshop 插件部署及应用内自动更新 |
 | **macOS 13+** | Apple Silicon（`arm64`，M1–M4） | **适配规划中** | 计划提供独立 `.dmg` 安装包、Apple 公证与应用内自动更新 |
 | **macOS 13+** | Intel（`x64`） | **适配规划中** | 计划提供独立 `.dmg` 安装包与应用内自动更新 |
 
@@ -80,7 +80,7 @@
 每个版本页面均提供官方 **SHA-256** 校验码。运行安装包前可在 PowerShell 中核对：
 
 ```powershell
-Get-FileHash .\DesignEcho-Setup-1.0.3-Windows-x64.exe -Algorithm SHA256
+Get-FileHash .\DesignEcho-Setup-1.0.4-Windows-x64.exe -Algorithm SHA256
 ```
 
 ### 3. 安装步骤（Windows）
@@ -108,6 +108,7 @@ Get-FileHash .\DesignEcho-Setup-1.0.3-Windows-x64.exe -Algorithm SHA256
 
 | 版本 | 发布日期 | 支持平台 | 版本摘要 |
 | --- | --- | --- | --- |
+| [`v1.0.4`](https://github.com/CHEN126110/DesignEcho-Releases/releases/tag/v1.0.4) | `2026-12-08` | Windows 64 位 | 内测更新（内置 Photoshop 插件升级至 `v2.0.1`）：全链路响应、冷启动与多图层画布执行提速；修复批量删层误拦截与渐变方向偏差返工；修正通用设计评审误套用手机小屏字号标准；重构底部输入工具条对齐；全面加固软件或 Photoshop 运行中的覆盖升级与卸载防堵塞体验 |
 | [`v1.0.3`](https://github.com/CHEN126110/DesignEcho-Releases/releases/tag/v1.0.3) | `2026-12-08` | Windows 64 位 | 正式启用官方高速自动更新加速通道并新增双源自动容灾兜底，大幅提升国内网络环境下客户端检查与后台下载新版本的连接速度与稳定性 |
 | [`v1.0.2`](https://github.com/CHEN126110/DesignEcho-Releases/releases/tag/v1.0.2) | `2026-12-08` | Windows 64 位 | 将 Smile AI Studio 聚合网关恢复至「设置 → API 密钥」顶层主模型区并纳入已配置概览条；支持 `v1.0.0` 及 `v1.0.1` 用户客户端内一键平滑升级 |
 | [`v1.0.1`](https://github.com/CHEN126110/DesignEcho-Releases/releases/tag/v1.0.1) | `2026-12-08` | Windows 64 位 | 修复部分环境误报未找到 Photoshop 与首次配 Key 默认模型不匹配问题；新增独立/绿色便携版 Photoshop 插件多源检测与应用内自助部署；优化首页即刻创作与设置页层级 |
