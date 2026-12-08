@@ -35,7 +35,6 @@
 | **Windows 10 / 11** | 64 位（`x64`） | **已支持（[`v1.0.0`](https://github.com/CHEN126110/DesignEcho-Releases/releases/tag/v1.0.0)）** | 安装向导自动部署 Photoshop 插件，支持应用内自动更新 |
 | **macOS 13+** | Apple Silicon（`arm64`，M1–M4） | **适配规划中** | 计划提供独立 `.dmg` 安装包、Apple 公证与应用内自动更新 |
 | **macOS 13+** | Intel（`x64`） | **适配规划中** | 计划提供独立 `.dmg` 安装包与应用内自动更新 |
-| **浏览器助手（可选）** | Chrome / Edge（跨平台） | **已支持（`v1.4.12`）** | 辅助读取你浏览器中已打开的参考网页 |
 
 > 如你正在等待 macOS 版本，欢迎在 [**Issues**](https://github.com/CHEN126110/DesignEcho-Releases/issues) 中留言你的 macOS 与 Photoshop 版本组合。
 
@@ -47,12 +46,12 @@
   - 内置官方 Photoshop 插件（安装时自动部署），直接创建与编辑真实图层、文字、蒙版与样式，输出设计师随时可手动微调的 `.psd` / `.psb` 源文件。
 - **边做边看的视觉自检**
   - 支持项目实拍素材总览选图与单图精读，理解主体构图与色彩层次；关键排版后自动查看当前 Photoshop 真实画面，辅助发现并修正压字、低对比度与裁切问题。
-- **参考画布与参考网页拆解**
-  - 在工作台并排管理画布、参考图、便签与网页链接，仅携带你明确引用的素材进入对话，避免风格串味；搭配可选浏览器助手，可读取你在 Chrome / Edge 中已打开的参考页面。
+- **参考画布与公开参考网页拆解**
+  - 在工作台并排管理画布、参考图、便签与公开参考网页链接，仅携带你明确引用的素材进入对话，避免风格串味。
 - **多模型自由切换 + 本地离线抠图**
   - 自由配置主流云端视觉模型（使用你自己的 API 密钥，兼容自定义服务商）或本地 Ollama，不被单一模型绑定；支持按需下载本地离线抠图模型，全程在本机运行。
 - **本地素材库与工作法复用**
-  - 支持只读连接本地 Eagle 素材库进行视觉检索；可将常用设计规范整理为可复用工作法，按项目需要随时启用。
+  - 支持只读连接本地 Eagle 素材库进行视觉检索（独立内置参考库正在规划中）；可将常用设计规范整理为可复用工作法，按项目需要随时启用。
 
 ---
 
@@ -64,7 +63,7 @@
 | **Adobe Photoshop** | Adobe Photoshop 2024（`25.0`）或更新版本（兼容 2024 / 2025 / 2026） |
 | **Adobe Creative Cloud** | 需保留 Creative Cloud 桌面组件，用于自动安装与升级 Photoshop 插件 |
 | **模型访问** | 自行准备任一受支持的云端视觉模型 API 密钥，或配置本地 Ollama |
-| **可选配套** | Chrome / Edge（浏览器助手扩展）、Eagle（本地素材库） |
+| **可选配套** | Eagle（本地素材库） |
 
 ---
 
@@ -75,7 +74,6 @@
 前往 [**Releases 页面**](https://github.com/CHEN126110/DesignEcho-Releases/releases/latest) 下载：
 
 - **Windows 安装包**：`DesignEcho-Setup-<版本>-Windows-x64.exe`（已内置 Photoshop 插件）
-- **浏览器助手（可选）**：`DesignEcho-Browser-Extension-<版本>.zip`（Chrome / Edge 扩展）
 
 ### 2. 校验文件完整性（推荐）
 
@@ -93,22 +91,13 @@ Get-FileHash .\DesignEcho-Setup-1.0.0-Windows-x64.exe -Algorithm SHA256
    - 安装向导会自动检测本机 Photoshop 2024+ 并部署 DesignEcho 插件；
 3. 启动 Photoshop，在顶部菜单 **「增效工具 / 插件 → DesignEcho」** 打开面板，即可与桌面端自动连接。
 
-### 4. （可选）安装 Chrome / Edge 浏览器助手
-
-如需在参考栏读取需登录才能浏览的参考网站：
-
-1. 将 `DesignEcho-Browser-Extension-<版本>.zip` 解压到一个固定目录（使用期间请勿删除）；
-2. 打开 Chrome（`chrome://extensions`）或 Edge（`edge://extensions`），开启右上角 **开发者模式**；
-3. 点击 **加载已解压的扩展程序**，选择解压后的目录；
-4. 点击浏览器工具栏扩展图标，确认显示 **已连接** 即可使用。
-
 ---
 
 ## 快速上手
 
 1. **配置模型密钥**：首次打开 DesignEcho 后，点击右上角 **设置 → API 密钥**，填写你的视觉模型 API 密钥并测试连通；
 2. **打开项目文件夹**：在首页选择一个包含素材图片或 PSD 的本地项目目录；
-3. **开始协作设计**：在左侧参考栏放入参考图、便签或粘贴网页链接并引用到对话，用自然语言描述你的设计目标即可在 Photoshop 中实时分层制作；
+3. **开始协作设计**：在左侧参考栏放入参考图、便签或粘贴公开参考网页链接并引用到对话，用自然语言描述你的设计目标即可在 Photoshop 中实时分层制作；
 4. **随时手动接手**：所有图层都在你本机 Photoshop 中实时生成，你可以随时手动微调字号、位置或色彩，再继续下一轮协作。
 
 ---
@@ -119,7 +108,7 @@ Get-FileHash .\DesignEcho-Setup-1.0.0-Windows-x64.exe -Algorithm SHA256
 
 | 版本 | 发布日期 | 支持平台 | 版本摘要 |
 | --- | --- | --- | --- |
-| [`v1.0.0`](https://github.com/CHEN126110/DesignEcho-Releases/releases/tag/v1.0.0) | `2026-12-08` | Windows 64 位 | 首个正式版：Photoshop 原生分层协作、视觉自检、参考画布与网页拆解、多模型密钥自由接入、本地离线抠图与 Eagle 素材库只读连接 |
+| [`v1.0.0`](https://github.com/CHEN126110/DesignEcho-Releases/releases/tag/v1.0.0) | `2026-12-08` | Windows 64 位 | 首个正式版：Photoshop 原生分层协作、视觉自检、参考画布与网页拆解、多模型密钥自由接入与本地离线抠图 |
 
 ---
 
@@ -127,7 +116,7 @@ Get-FileHash .\DesignEcho-Setup-1.0.0-Windows-x64.exe -Algorithm SHA256
 
 - **本地优先，无遥测**：你的设计原稿、项目素材与对话记录保留在本机，无行为遥测或广告追踪；
 - **密钥加密直连**：模型 API 密钥通过操作系统安全机制加密存储在本机，请求直接发往你选择的模型服务商，不经过第三方中转服务器；
-- **仅限本机通信**：桌面端与本机 Photoshop 插件、浏览器助手之间仅限本地通信，不向局域网暴露接口；
+- **仅限本机通信**：桌面端与本机 Photoshop 插件之间仅限本地通信，不向局域网暴露接口；
 - **平滑升级与无损卸载**：升级自动保留已有设置与密钥；通过系统应用设置正常卸载时，会自动注销 Photoshop 插件并清理应用自身数据，绝不删除你项目目录中的 PSD 或图片作品。
 
 ---
@@ -161,7 +150,7 @@ Get-FileHash .\DesignEcho-Setup-1.0.0-Windows-x64.exe -Algorithm SHA256
 
 ### 许可与商标声明
 
-- 本仓库提供的桌面安装程序、插件与配套扩展均为 DesignEcho 官方二进制发行版本，仅供合法下载与使用；未经授权请勿反编译、篡改或二次打包分发。
+- 本仓库提供的桌面安装程序与内置插件均为 DesignEcho 官方二进制发行版本，仅供合法下载与使用；未经授权请勿反编译、篡改或二次打包分发。
 - **Adobe**、**Adobe Photoshop** 与 **Adobe Creative Cloud** 是 Adobe Inc. 在美国和/或其他国家或地区的注册商标或商标。DesignEcho 为独立第三方软件，与 Adobe Inc. 无任何隶属、赞助或官方背书关系。
 
 ---
